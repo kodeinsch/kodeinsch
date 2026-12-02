@@ -25,7 +25,7 @@ dan mencatat prosesnya di GitHub.
 Catatan latihan saya saat belajar Markdown, commit,
 branch, dan pull request.
 
-[Buka jurnal belajar saya](https://github.com/USERNAME/jurnal-belajar-it)
+[Buka jurnal belajar saya](https://github.com/kodeinsch/jurnal-belajar-it)
 
 ## 🚀 Langkah Berikutnya
 
